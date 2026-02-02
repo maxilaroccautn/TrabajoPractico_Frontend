@@ -1,0 +1,344 @@
+body {
+  background-color: #171F2F;
+}
+
+.divBody {
+  background-color: rgb(0, 0, 0);
+  min-height: 75vh;
+  padding: 1rem;
+}
+
+/* pie de la pagina */
+footer {
+  padding: 1rem;
+}
+.navbar-brand {
+  color: aquamarine;
+  font-size: 1.5rem;
+}
+
+.tituloPagina {
+  font-size: 1.75rem;
+  font-weight: 500;
+  color: #D7FB00;
+  text-shadow: 1px 1px 2px black, 0 0 25px #D7FB00, 0 0 5px rgb(104, 171, 216);
+  border-bottom-style: solid;
+  border-color: #D7FB00;
+  border-bottom-width: thin;
+  padding-bottom: 0.1em;
+  margin-bottom: 0.5em;
+}
+
+
+
+/* todos los formularios */
+form {
+  background-color: #171F2F;
+  border-radius: 0.5rem;
+  border-style: solid;
+  border-color: #D7FB00;
+  border-width: thin;
+  margin: 0em 0.5rem 1rem 0.5rem;
+  padding: 0.5rem;
+  box-shadow: 0.62rem 0.62rem 0.31rem #D7FB00;
+}
+
+/* espacio en los botones contenidos en un div con esta clase */
+.botones button {
+  margin: 0em 0.5em 0.5em 0em;
+}
+
+/* todos los labels menos los de los radio y check */
+label:not([class^='custom-control']) {
+  background-color: #1b1b1b;
+  border-radius: 0.625em 0.2em 0rem 0.625em;
+  border-bottom: solid;
+  margin-right: -0.9em; /* para que columna label este cerca del input*/
+  padding-left: 0.5em;
+  display: block;
+  height: 90%;
+}
+
+/*<=576*/
+@media only screen and (max-width: 575px) {
+  label:not([class^='custom-control']) {
+    margin-right: 0em;
+    margin-top: 0.3rem; /* para separar grupo label/input */
+  }
+}
+
+/*>=576*/
+@media only screen and (min-width: 576px) {
+  .inputMedio {
+    width: 12em;
+  }
+  .inputChico {
+    width: 7em;
+  }
+}
+
+.pyBadge {
+  background-color: #000000;
+  color: #D7FB00;
+  /* font-size: 1.1em; */
+  display: inline-block;
+  padding: 0.35em 0.4em;
+  font-weight: 700;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: baseline;
+  border-radius: 0.25rem;
+}
+
+/* mensajes de validacion */
+.validacion {
+  color: red;
+  font-size: 0.8em;
+  font-style: italic;
+  padding-left: 1em;
+  padding-bottom: 0.5em;
+}
+
+/* mensajes de alerta al buscar y grabar */
+.mensajesAlert {
+  /* color: #495057; */
+  margin: 0rem 0.5rem 0rem 0.5rem;
+}
+
+.paginador {
+  background-color: #e9ecef;
+  padding: 0.5rem 1rem 0rem 1rem;
+  margin-top: -1rem; /* para pegarlo a la tabla */
+}
+
+/* todos los input a mayusculas, y no sus placeholders*/
+input {
+  text-transform: uppercase;
+  /* margin-bottom: 0.2em;  */
+  /*separa renglones*/
+}
+::placeholder {
+  text-transform: none;
+}
+
+/* encabezados de tablas */
+thead {
+  /* bootstrap thead-light*/
+  color: #495057;
+  background-color: #aeb7d7; /* #e9ecef; */
+  border-color: #dee2e6;
+}
+
+/* redes al pie de pagina */
+.redes {
+  background-color: blue;
+  color: white;
+  padding: 0.4em;
+  margin: 0.3em;
+  border-radius: 1em;
+}
+
+.btn{ 
+ margin-right: 10px;
+}
+
+table th, table td {
+  text-align: center;
+}
+
+.heading3 {
+  padding: 5px;
+  font-family: 'Trebuchet MS', Times, serif;
+}
+/* Estilo por defecto de los botones */
+.nav-link {
+  color: #ffffff; /* Color blanco por defecto */
+  transition: color 0.3s; /* Transición suave para el cambio de color */
+}
+
+/* Estilo cuando el enlace está activo (página actual) */
+.nav-link.active {
+  color: #D7FB00; /* Color verde */
+}
+
+/* Estilo cuando se pasa el mouse por encima */
+.nav-link:hover:not(.active) {
+  color: #555555; /* Color gris claro cuando se pasa el mouse */
+}
+
+/* Estilo cuando se hace clic */
+.nav-link:active:not(.active) {
+  color: #D7FB00; /* Color #D7FB00 cuando se hace clic */
+}
+
+/* Efecto de escala al pasar el mouse */
+.nav-link.nav-link:hover:not(.active) {
+  transform: scale(1.05); /* Aumentar el tamaño al 105% */
+}
+
+/* Estilo inicial de los elementos */
+.navbar-brand {
+  opacity: 0; /* Inicialmente invisible */
+  transform: translateY(100%); /* Empieza abajo */
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+/* Animación para mostrar el botón de la marca */
+@keyframes slideDown {
+  0% {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Aplicar la animación al botón de la marca */
+.navbar-brand {
+  animation: slideDown 0.5s forwards; /* 0.5s de duración */
+}
+
+/* Estilo inicial de los elementos */
+.nav-item {
+  opacity: 0; /* Inicialmente invisibles */
+  transform: translateX(-100%); /* Empiezan a la izquierda */
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+/* Animación para mostrar los elementos */
+@keyframes slideFromLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Aplicar la animación a los elementos */
+.nav-item {
+  animation: slideFromLeft 0.5s forwards; /* 0.5s de duración */
+}
+
+/* Efecto de escala al pasar el mouse */
+.nav-item {
+  transition: transform 0.3s ease; /* Transición suave */
+}
+
+.nav-item:hover {
+  transform: scale(0.95); /* Reducir el tamaño al 95% */
+}
+
+
+/* Efecto de escala al pasar el mouse y al estado normal */
+.btn-ver-miembros {
+  transition: transform 0.3s ease; /* Transición suave */
+}
+
+.btn-ver-miembros:hover {
+  transform: scale(1.1); /* Aumenta el tamaño al 110% */
+}
+
+.btn-ver-miembros:not(:hover) {
+  transform: scale(1); /* Regresa al tamaño original */
+}
+
+/* Animación para el título "CONAN GYM" */
+@keyframes aparecerTitulo {
+  0% {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Animación para la frase "Entrená para sacar tu león interior" */
+@keyframes aparecerFrase1 {
+  0% {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Animación para la frase siguiente */
+@keyframes aparecerFrase2 {
+  0% {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Animación para la siguiente frase */
+@keyframes aparecerFrase3 {
+  0% {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Animación para la última frase */
+@keyframes aparecerFrase4 {
+  0% {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.titulo-animado {
+  animation: aparecerTitulo 1s ease forwards;
+  opacity: 0;
+}
+
+.frase-animada1 {
+  animation: aparecerFrase1 1s ease 1s forwards;
+  opacity: 0;
+}
+
+.frase-animada2 {
+  animation: aparecerFrase1 1s ease 1.5s forwards;
+  opacity: 0;
+}
+
+.frase-animada3 {
+  animation: aparecerFrase2 1s ease 2s forwards;
+  opacity: 0;
+}
+
+.frase-animada4 {
+  animation: aparecerFrase3 1s ease 2.5s forwards;
+  opacity: 0;
+}
+
+.frase-animada5 {
+  animation: aparecerFrase4 1s ease 3s forwards;
+  opacity: 0;
+}
+
+.frase-animada6 {
+  animation: aparecerFrase4 1s ease 3.5s forwards;
+  opacity: 0;
+}
